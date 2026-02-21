@@ -1,0 +1,29 @@
+body{
+    font:20px arial, sans-sarif;
+}
+
+.navbar{
+    background-color: #27d421;
+}
+
+.quem-somos{
+    background-color: #57e745;
+    color: white;
+}
+.margin{   
+    padding-bottom: 50px;
+    padding-top: 10px;
+}
+
+.parceiros{
+    background-color: #7bf364;
+}
+
+.servicos{
+    background-color: #A0ff82;    
+}
+
+.bg-footer{
+    background-color: #93e3f3;
+    padding-top: 50px;
+}
